@@ -79,7 +79,7 @@ export function ChatAssistant() {
   }
 
   return (
-    <div className="kenis-chat fixed bottom-4 right-4 z-50 flex flex-col items-end gap-2">
+    <div className="kenis-chat fixed bottom-20 right-4 z-[100] flex flex-col items-end gap-2 sm:bottom-16">
       {open ? (
         <div
           className="flex max-h-[min(70vh,560px)] w-[min(380px,calc(100vw-2rem))] flex-col overflow-hidden rounded-2xl border border-steel/50 bg-ink-raised shadow-[0_16px_40px_rgba(0,0,0,0.45)]"
