@@ -11,6 +11,17 @@
 # Netlify (Domain management). Adding the same redirect here causes a loop if the
 # primary domain is ever set to keniswcs.com.
 
+# Business card slug rename; keep so printed /card/chakrapani QRs still open.
+[[redirects]]
+  from = "/card/chakrapani"
+  to = "/card/chaks/"
+  status = 301
+
+[[redirects]]
+  from = "/card/chakrapani/"
+  to = "/card/chaks/"
+  status = 301
+
 # Addresses used by the October 2026 simplified site; keep so old links still work.
 [[redirects]]
   from = "/solutions/ai-operations/*"
