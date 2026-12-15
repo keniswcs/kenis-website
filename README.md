@@ -33,7 +33,7 @@ kenis-website/
 │   │   ├── analytics/        # /analytics (live UCH/RCH sample dashboard)
 │   │   ├── expertise/        # /expertise
 │   │   ├── contact/          # /contact
-│   │   └── card/             # Digital business cards + QR (/card, /card/raja, /card/chakrapani)
+│   │   └── card/             # Digital business cards + QR (/card, /card/raja, /card/chaks)
 │   ├── components/           # Header, footer, slideshow, shared page pieces
 │   ├── content/              # Editable copy, one file per page (cards.ts for contacts)
 │   └── lib/                  # Shared utilities (future)

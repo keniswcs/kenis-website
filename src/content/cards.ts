@@ -24,8 +24,8 @@ export const cards: readonly BusinessCard[] = [
     backArt: "/images/cards/back-art.jpg",
   },
   {
-    slug: "chakrapani",
-    name: "Chakrapani Reddy",
+    slug: "chaks",
+    name: "Chaks M",
     title: "CTO",
     tagline: "Warehouse systems integration",
     phone: { display: "(945) 416-2339", tel: "+19454162339" },
